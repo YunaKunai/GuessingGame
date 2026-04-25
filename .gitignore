@@ -4,3 +4,6 @@
 # Ignore IDE specific folder
 .vscode/
 bin/
+
+# Ignore Mac Bloat
+.DS_Store
