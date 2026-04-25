@@ -1,0 +1,6 @@
+# Ignore copiled Java files
+*.class
+
+# Ignore IDE specific folder
+.vscode/
+bin/
